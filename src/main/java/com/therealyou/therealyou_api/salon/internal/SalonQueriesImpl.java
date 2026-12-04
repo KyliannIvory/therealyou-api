@@ -1,7 +1,8 @@
 package com.therealyou.therealyou_api.salon.internal;
 
 import com.therealyou.therealyou_api.salon.OfferingDto;
-import com.therealyou.therealyou_api.salon.SalonFacade;
+import com.therealyou.therealyou_api.salon.SalonQueries;
+import com.therealyou.therealyou_api.salon.SalonDetailsDto;
 import com.therealyou.therealyou_api.salon.SalonDto;
 import com.therealyou.therealyou_api.salon.internal.service.OfferingService;
 import com.therealyou.therealyou_api.salon.internal.service.SalonService;
@@ -13,7 +14,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
-public class SalonFacadeImpl implements SalonFacade {
+public class SalonQueriesImpl implements SalonQueries {
 
     private final SalonService salonService;
     private final OfferingService offeringService;
@@ -32,5 +33,10 @@ public class SalonFacadeImpl implements SalonFacade {
     @Override
     public List<OfferingDto> findOfferingsBySalonId(UUID salonId) {
         return offeringService.findBySalonId(salonId);
+    }
+
+    @Override
+    public Optional<SalonDetailsDto> findActiveBySlug(String slug) {
+        return salonService.findActiveBySlug(slug);
     }
 }
