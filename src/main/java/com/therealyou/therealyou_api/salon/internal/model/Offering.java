@@ -48,4 +48,7 @@ public class Offering {
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "salon_id", nullable = false)
     private Salon salon;
+
+    @Column(nullable = false)
+    private boolean active;
 }
