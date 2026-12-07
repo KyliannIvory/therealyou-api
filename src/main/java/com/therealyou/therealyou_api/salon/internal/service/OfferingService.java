@@ -2,6 +2,7 @@ package com.therealyou.therealyou_api.salon.internal.service;
 
 import com.therealyou.therealyou_api.salon.OfferingDto;
 import com.therealyou.therealyou_api.salon.internal.mapper.OfferingMapper;
+import com.therealyou.therealyou_api.salon.internal.model.Offering;
 import com.therealyou.therealyou_api.salon.internal.repository.OfferingRepository;
 import java.util.List;
 import java.util.Optional;
@@ -24,5 +25,9 @@ public class OfferingService {
 
     public List<OfferingDto> findBySalonId(UUID salonId) {
         return mapper.toDtos(repo.findBySalon_Id(salonId));
+    }
+
+    public List<Offering> findActiveBySalonId(UUID salonId) {
+        return repo.findBySalon_IdAndActiveTrue(salonId);
     }
 }

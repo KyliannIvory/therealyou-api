@@ -8,31 +8,31 @@ DELETE FROM salon;
 
 -- Salons
 
-INSERT INTO salon (id, name, description, city, municipality, neighborhood, location_marker, phone) VALUES
+INSERT INTO salon (id, name, description, city, municipality, neighborhood, location_marker, phone, slug, status) VALUES
                                                                                                         ('01936a00-0000-7000-8000-000000000001',
                                                                                                          'Belle Tresse Angré',
                                                                                                          'Salon spécialisé dans les tresses : box braids, knotless, nattes collées. Ambiance familiale, rendez-vous conseillé le week-end.',
-                                                                                                         'Abidjan', 'Cocody', 'Angré', 'À côté de la pharmacie, en face de l''arrêt de gbaka', '+2250700000001'),
+                                                                                                         'Abidjan', 'Cocody', 'Angré', 'À côté de la pharmacie, en face de l''arrêt de gbaka', '+2250700000001', 'belle-tresse-angre', 'ACTIVE'),
 
                                                                                                         ('01936a00-0000-7000-8000-000000000002',
                                                                                                          'Le Barbier de la Riviera',
                                                                                                          'Barbershop moderne : coupes, dégradés, taille de barbe et soins homme. Sans rendez-vous en semaine.',
-                                                                                                         'Abidjan', 'Cocody', 'Riviera 2', 'Au rez-de-chaussée de l''immeuble bleu, après le supermarché', '+2250500000002'),
+                                                                                                         'Abidjan', 'Cocody', 'Riviera 2', 'Au rez-de-chaussée de l''immeuble bleu, après le supermarché', '+2250500000002', 'le-barbier-de-la-riviera', 'ACTIVE'),
 
                                                                                                         ('01936a00-0000-7000-8000-000000000003',
                                                                                                          'Nappy Queen Niangon',
                                                                                                          'Spécialiste des cheveux naturels et des locks : création, entretien, soins hydratants.',
-                                                                                                         'Abidjan', 'Yopougon', 'Niangon', 'Derrière l''école primaire, deuxième rue à gauche', '+2250100000003'),
+                                                                                                         'Abidjan', 'Yopougon', 'Niangon', 'Derrière l''école primaire, deuxième rue à gauche', '+2250100000003', 'nappy-queen-niangon', 'ACTIVE'),
 
                                                                                                         ('01936a00-0000-7000-8000-000000000004',
                                                                                                          'Maison Glamour Zone 4',
                                                                                                          'Salon haut de gamme : perruques, tissages, soins profonds et brushing.',
-                                                                                                         'Abidjan', 'Marcory', 'Zone 4', 'Dans la galerie commerciale, premier étage', '+2250700000004'),
+                                                                                                         'Abidjan', 'Marcory', 'Zone 4', 'Dans la galerie commerciale, premier étage', '+2250700000004', 'maison-glamour-zone-4', 'ACTIVE'),
 
                                                                                                         ('01936a00-0000-7000-8000-000000000005',
                                                                                                          'Studio Coiffure Abobo-Gare',
                                                                                                          'Salon mixte de quartier : tresses, coupes homme et soins à petits prix.',
-                                                                                                         'Abidjan', 'Abobo', 'Abobo-Gare', 'Près du marché, en face de la station de taxis', '+2250500000005');
+                                                                                                         'Abidjan', 'Abobo', 'Abobo-Gare', 'Près du marché, en face de la station de taxis', '+2250500000005', 'studio-coiffure-abobo-gare', 'ACTIVE');
 
 
 -- Offerings
